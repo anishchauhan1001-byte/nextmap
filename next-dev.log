@@ -1,0 +1,16 @@
+
+> real-estate-map-nextjs@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 4173
+
+  ▲ Next.js 14.2.5
+  - Local:        http://127.0.0.1:4173
+  - Network:      http://127.0.0.1:4173
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 5.2s (573 modules)
+ GET / 200 in 5437ms
+ GET / 200 in 86ms
+ GET / 200 in 52ms
+ GET / 200 in 73ms
